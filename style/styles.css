@@ -1,0 +1,29 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+
+body{
+    padding: 100px;
+    gap: 10px;
+}
+
+
+
+
+
+.glass-hold{
+    background-color: rgba(224, 208, 238, 0.628);
+    width: 500px;
+    height: 600px;
+    padding: 50px;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+
+.glass-hold .tema{
+    margin-left: 50px;
+    width: 10px;
+    
+}
